@@ -55,6 +55,7 @@
 - [Microsoft Agent Framework](https://www.microsoft.com/en-us/research/project/autogen/) – Enterprise agent stack around AutoGen/AG2.
 - [Google Vertex AI Agent Builder](https://cloud.google.com/vertex-ai) – Managed platform for search, conversation, and tool-using agents.
 - [Botpress Cloud](https://botpress.com/) – Hosted agent creation and deployment platform.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) – Open-source (Apache-2.0) control plane that runs AI agent runtimes like Hermes and OpenClaw on your own Kubernetes and records every conversation, tool call, log and cost.
 
 ## Starter Kits
 
