@@ -70,6 +70,7 @@
 - [SmolAgents Examples](https://github.com/samwit/smolagents_examples) – Collaborative agent systems with tool use.
 - [AutoGroq](https://github.com/jgravelle/AutoGroq) – Team-based AI agent system for project assistance.
 - [ImageAgent (LangGraph)](https://github.com/josefdc/ImageAgent) – Image-editing agent powered by LangGraph.
+- [Kling AI Agent Skills & MCP](https://github.com/klingai-tech/claude-plugin) — Multimodal agent skills and OAuth 2.1 MCP connector for video, image, storyboard, and motion generation.
 
 ## Learning Resources
 
