@@ -55,6 +55,8 @@
 - [Microsoft Agent Framework](https://www.microsoft.com/en-us/research/project/autogen/) – Enterprise agent stack around AutoGen/AG2.
 - [Google Vertex AI Agent Builder](https://cloud.google.com/vertex-ai) – Managed platform for search, conversation, and tool-using agents.
 - [Botpress Cloud](https://botpress.com/) – Hosted agent creation and deployment platform.
+- **[IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent)** - Ed25519-signed OpenAPI 3.0.3 prepaid spend platform and MIT MCP servers for autonomous agents to issue virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
+
 
 ## Starter Kits
 
