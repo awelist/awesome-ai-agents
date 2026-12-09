@@ -55,6 +55,7 @@
 - [Microsoft Agent Framework](https://www.microsoft.com/en-us/research/project/autogen/) – Enterprise agent stack around AutoGen/AG2.
 - [Google Vertex AI Agent Builder](https://cloud.google.com/vertex-ai) – Managed platform for search, conversation, and tool-using agents.
 - [Botpress Cloud](https://botpress.com/) – Hosted agent creation and deployment platform.
+- [OLEG x402 MCP & Audit](https://x402.fored.id/mcp) – Hosted Streamable HTTP MCP server (479 tools, 242 Base USDC x402 pay-per-call routes) and [express security audit](https://fored.id/audit) for autonomous AI agents.
 
 ## Starter Kits
 
