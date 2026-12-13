@@ -48,6 +48,7 @@
 - [Bosun](https://github.com/virtengine/bosun) – Open source workflow and control framework for engineering-focused AI agents.
 - [OpenAgents](https://github.com/openagents-org/openagents) – Open source platform for building multi-agent systems with protocol-based communication and orchestration.
 - [YYLO](https://github.com/yylo-dev/yylo) – Command-line orchestrator for coding agents with isolated worktrees, task validation, review, and governed merge workflows.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Open-source MCP coordination rooms and agent network uniting Claude Code, Codex, Cursor, Gemini, Antigravity, and Hermes with channels, DMs, DAG OKR tasks, and proposals.
 
 ## Platforms
 
