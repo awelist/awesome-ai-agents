@@ -37,6 +37,7 @@
 - [Botpress](https://github.com/botpress/botpress) – Platform for conversational and task-focused agents.
 - [Mastra](https://github.com/mastra-ai/mastra) – TypeScript/Node.js framework for agentic applications.
 - [Kitaru](https://github.com/zenml-io/kitaru) – Durable execution framework for AI agents with checkpoints, replay, and stateful workflows using Python control flow.
+- [Ailoy](https://github.com/brekkylab/ailoy) – Open-source agent SDK for Python, Node.js and Rust where every agent runs in its own Linux microVM.
 
 ## Multi-Agent Orchestration
 
