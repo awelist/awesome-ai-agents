@@ -55,6 +55,7 @@
 - [Microsoft Agent Framework](https://www.microsoft.com/en-us/research/project/autogen/) – Enterprise agent stack around AutoGen/AG2.
 - [Google Vertex AI Agent Builder](https://cloud.google.com/vertex-ai) – Managed platform for search, conversation, and tool-using agents.
 - [Botpress Cloud](https://botpress.com/) – Hosted agent creation and deployment platform.
+- [Holosol SuperRPC](https://holosol.xyz/) - Zero-key multi-chain Solana and 13 EVM JSON-RPC gateway and Streamable HTTP MCP server (`xyz.holosol/superrpc`) with free discovery probes and x402 v2 pay-per-call USDC billing.
 
 ## Starter Kits
 
