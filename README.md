@@ -70,6 +70,7 @@
 - [SmolAgents Examples](https://github.com/samwit/smolagents_examples) – Collaborative agent systems with tool use.
 - [AutoGroq](https://github.com/jgravelle/AutoGroq) – Team-based AI agent system for project assistance.
 - [ImageAgent (LangGraph)](https://github.com/josefdc/ImageAgent) – Image-editing agent powered by LangGraph.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) – Multilingual health knowledge hub with 5 installable agent skills, zero-auth Remote MCP server, and free clinical calculators.
 
 ## Learning Resources
 
