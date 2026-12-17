@@ -49,6 +49,8 @@
 - [OpenAgents](https://github.com/openagents-org/openagents) – Open source platform for building multi-agent systems with protocol-based communication and orchestration.
 - [YYLO](https://github.com/yylo-dev/yylo) – Command-line orchestrator for coding agents with isolated worktrees, task validation, review, and governed merge workflows.
 
+- [Ailin¹](https://github.com/ailinone/collective-intelligence) – Collective intelligence engine that coordinates 100,000+ models through 30+ strategies across 240+ providers, with verifiable results and a full audit trail on every request.
+
 ## Platforms
 
 - [Agno AgentOS](https://www.agno.com/) – Hosted and self-hosted agent operating system.
