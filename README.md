@@ -52,6 +52,7 @@
 ## Platforms
 
 - [Agno AgentOS](https://www.agno.com/) – Hosted and self-hosted agent operating system.
+- [ASIN-HHC](https://asin-hhc.org/system) – Verification and settlement layer for builder/agent work: replayable hash-chained ledger, 12-tool remote MCP, and payout only after independent verification.
 - [Microsoft Agent Framework](https://www.microsoft.com/en-us/research/project/autogen/) – Enterprise agent stack around AutoGen/AG2.
 - [Google Vertex AI Agent Builder](https://cloud.google.com/vertex-ai) – Managed platform for search, conversation, and tool-using agents.
 - [Botpress Cloud](https://botpress.com/) – Hosted agent creation and deployment platform.
