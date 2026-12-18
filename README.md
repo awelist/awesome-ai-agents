@@ -37,6 +37,7 @@
 - [Botpress](https://github.com/botpress/botpress) – Platform for conversational and task-focused agents.
 - [Mastra](https://github.com/mastra-ai/mastra) – TypeScript/Node.js framework for agentic applications.
 - [Kitaru](https://github.com/zenml-io/kitaru) – Durable execution framework for AI agents with checkpoints, replay, and stateful workflows using Python control flow.
+- [Jiva](https://github.com/KarmaloopAI/Jiva) – CLI-first open source autonomous agent in TypeScript that plans and executes tasks from the terminal, with MCP client support, a Skills system, and a persona plugin framework.
 
 ## Multi-Agent Orchestration
 
