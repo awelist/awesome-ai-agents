@@ -56,6 +56,7 @@
 - [Google Vertex AI Agent Builder](https://cloud.google.com/vertex-ai) – Managed platform for search, conversation, and tool-using agents.
 - [Botpress Cloud](https://botpress.com/) – Hosted agent creation and deployment platform.
 - [Agent Barn](https://agentbarn.dev) – Open-source control plane for AI agents on your own Kubernetes cluster, with per-agent costs, access controls and audit logs.
+- [PTALK](https://en.ptalkai.com/) – Turnkey AI voice hardware OEM/ODM platform and multilingual conversational agent devices across nine languages, including cultural-tourism audio guides, interactive AI toys, the Wi-Fi PTALKALLRUN AI Photo Frame, and the Yibobo 4G AI Pocket Translator.
 
 ## Starter Kits
 
