@@ -48,6 +48,7 @@
 - [Bosun](https://github.com/virtengine/bosun) – Open source workflow and control framework for engineering-focused AI agents.
 - [OpenAgents](https://github.com/openagents-org/openagents) – Open source platform for building multi-agent systems with protocol-based communication and orchestration.
 - [YYLO](https://github.com/yylo-dev/yylo) – Command-line orchestrator for coding agents with isolated worktrees, task validation, review, and governed merge workflows.
+- [Alook](https://github.com/alookai/alook) – Open-source local-first multiplayer team chat where human teammates and local coding agents (Claude Code, Codex, OpenCode, Cursor) collaborate in shared channels ([alook.ai](https://alook.ai)).
 
 ## Platforms
 
