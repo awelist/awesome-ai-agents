@@ -79,6 +79,7 @@
 - [SmolAgents Tutorials](https://github.com/huggingface/smolagents) – Examples of code-first agent development.
 - [Learn Agentic Patterns](https://learnagenticpatterns.com/) – Interactive curriculum covering agentic AI design patterns, including planning, tool use, and multi-step workflows.
 - [Yople](https://yople.org/) – Practice cases for reviewing agent delegation, handoffs and approval decisions against worked answers.
+- [WebDataEval](https://webdataeval.com/guides/best-mcp-web-scraping-servers/) – Open-source cost calculator and audited guide comparing 9 web scraping MCP servers for coding agents across 1x–75x credit multipliers and spend caps.
 
 ## Related Awesome Lists
 
